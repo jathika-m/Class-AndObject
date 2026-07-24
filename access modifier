@@ -1,0 +1,41 @@
+class Application {
+    //private -> accessed with the class 
+    private String name;
+    int accno;//taken as default can be accessed within the package
+
+    void Display() {
+        System.out.println(name + " " + accno);
+    }
+
+    void value(String s, int n) {
+        name = s;
+        accno = n;
+    }
+
+    String getvalue() {
+        return name;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Application obj = new Application();
+
+        obj.accno = 7623;
+        obj.Display();
+
+        // Second object
+        Application obj1 = new Application();
+        obj1.Display();
+
+        // Third object
+        Application obj2 = new Application();
+        obj2.value("Hari", 1004);
+
+        String str = obj2.getvalue();
+        System.out.println(str);
+
+        
+    }
+}
