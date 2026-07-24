@@ -1,0 +1,16 @@
+
+public class Main
+{
+    
+    String name;
+    int accno;
+    void Display(){
+        System.out.println(name+ " "+accno);
+    }
+	public static void main(String[] args) {
+		Main obj=new Main();
+		obj.name="jathika";
+		obj.accno=7623;
+		obj.Display();
+	}
+}
