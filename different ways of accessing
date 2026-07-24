@@ -1,0 +1,30 @@
+
+class application{
+    String name;
+    int accno;
+    void Display(){
+        System.out.println(name+ " "+accno);
+    }
+    void value(String s,int n){
+        name=s;
+        accno=n;
+    }
+}
+
+public class Main
+{
+    
+	public static void main(String[] args) {
+		application obj= new application();
+		obj.name="jathika";
+		obj.accno=7623;
+		obj.Display();
+		//a class has more than one object 
+		application obj1=new application();
+		obj1.Display();//if nothing was there it will return deault values 
+		application obj2=new application();
+		obj2.value("hari" ,1004);
+		obj2.Display();
+		
+	}
+}
